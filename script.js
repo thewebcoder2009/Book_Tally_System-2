@@ -15,7 +15,7 @@ const STORAGE_KEY = "neetBooks_v2";
 const PHYSICAL_CHEM_CHAPTERS = [
   "Solutions",
   "Electrochemistry",
-  "Chemical Kinetics
+  "Chemical Kinetics"
 ];
 
 // Inorganic chemistry chapters (O.P. Tandon applies)
