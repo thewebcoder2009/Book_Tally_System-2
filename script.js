@@ -13,52 +13,74 @@ const STORAGE_KEY = "neetBooks_v2";
 // adjust lists here if you want to change which chapters are considered
 // Physical chemistry chapters (N. Awasthi applies)
 const PHYSICAL_CHEM_CHAPTERS = [
-  "Some Basic Concepts of Chemistry",
-  "States of Matter",
-  "Thermodynamics",
-  "Equilibrium",
-  "Redox Reactions",
-  "Structure of Atom"
+  "Solutions",
+  "Electrochemistry",
+  "Chemical Kinetics
 ];
 
 // Inorganic chemistry chapters (O.P. Tandon applies)
 const INORGANIC_CHEM_CHAPTERS = [
-  "The s-Block Elements",
   "The p-Block Elements",
-  "Classification of Elements and Periodicity",
-  "Chemical Bonding and Molecular Structure"
+  "The d-block elements",
+  "Coordination Compound"
 ];
 
 const initial = {
 	physics: {
-		coreBooks: ["PW Module", "Aakash Module", "S.L. Arora", "H.C. Verma", "Aakash Momentum Booster", "MTG PYQ", "D.C. Pandey", "DPP"],
+		coreBooks: ["PW Module", "Aakash Module", "Aakash Momentum Booster", "MTG PYQ", "D.C. Pandey", "NEET ADVANCE DPP"],
 		allenBooks: ["Allen Module", "Allen NCR", "Allen Race", "Allen Extra Edge"],
 		chapters: [
-			"Physical world", "Units and Measurements", "Motion in a Straight Line", "Motion in a Plane",
-			"Laws of Motion", "Work Energy and Power", "System of Particles and Rotational Motion",
-			"Gravitation", "Mechanical Properties of Solids", "Mechanical Properties of Fluids",
-			"Thermal Properties of Matter", "Thermodynamics", "Kinetic Theory", "Oscillations", "Waves"
+			"Electric Charges and Fields",
+			"Electrostatic Potential and Capacitance",
+			"Current Electricity",
+			"Moving Charges and Magnetism",
+			"Magnetism and Matter",
+			"Electromagnetic Induction",
+			"Alternating Current",
+			"Electromagnetic Waves",
+			"Ray Optics and Optical Instruments",
+			"Wave Optics",
+			"Dual Nature of Radiation and Matter",
+			"Atoms",
+			"Nuclei",
+			"Semiconductor Electronics: Materials, Devices and Simple Circuits"
 		]
 	},
 	chemistry: {
-		coreBooks: ["PW Module", "Aakash Module", "N. Awasthi", "O.P. Tandon", "Aakash Momentum Booster", "MTG PYQ", "DPP"],
+		coreBooks: ["PW Module", "Aakash Module", "N. Awasthi", "O.P. Tandon", "MTG PYQ", "NEET ADVANCE DPP"],
 		allenBooks: ["Allen Module", "Allen NCR", "Allen Race", "Allen Extra Edge"],
 		chapters: [
-			"Some Basic Concepts of Chemistry", "Structure of Atom", "Classification of Elements and Periodicity",
-			"Chemical Bonding and Molecular Structure", "States of Matter", "Thermodynamics", "Equilibrium",
-			"Redox Reactions", "The s-Block Elements", "The p-Block Elements",
-			"Organic Chemistry: Basic Principles", "Hydrocarbons", "Environmental Chemistry"
+			"Solutions",
+			"Electrochemistry",
+			"Chemical Kinetics",
+			"Surface Chemistry",
+			"The p-Block Elements",
+			"The d- and f-Block Elements",
+			"Coordination Compounds",
+			"Haloalkanes and Haloarenes",
+			"Alcohols, Phenols and Ethers",
+			"Aldehydes, Ketones and Carboxylic Acids",
+			"Amines",
+			"Biomolecules"
 		]
 	},
 	biology: {
-		coreBooks: ["PW Module", "Aakash Module", "MTG Fingertips", "MTG PYQ", "Cengage", "Dr. Ali", "Aakash Momentum Booster", "PW Most Wanted Series", "DPP"],
+		coreBooks: ["PW Module", "Aakash Module", "MTG Fingertips", "MTG PYQ", "Cengage", "Dr. Ali", "PW Most Wanted Series", "NEET ADVANCE DPP"],
 		allenBooks: ["Allen Module", "Allen NCR", "Allen Race", "Allen Extra Edge"],
 		chapters: [
-			"The Living World", "Biological Classification", "Plant Kingdom", "Animal Kingdom", "Morphology of Flowering Plants",
-			"Anatomy of Flowering Plants", "Structural Organisation in Animals", "Cell-The Unit of Life", "Biomolecules",
-			"Cell Cycle and Cell Division", "Transport in Plants", "Mineral Nutrition", "Photosynthesis", "Respiration in Plants",
-			"Plant Growth and Development", "Digestion and Absorption", "Breathing and Exchange of Gases", "Body Fluids and Circulation",
-			"Excretory Products and their Elimination", "Locomotion and Movement", "Neural Control and Coordination", "Chemical Coordination and Integration"
+			"Sexual Reproduction in Flowering Plants",
+			"Human Reproduction",
+			"Reproductive Health",
+			"Principles of Inheritance and Variation",
+			"Molecular Basis of Inheritance",
+			"Evolution",
+			"Human Health and Disease",
+			"Organisms and Population",
+			"Microbes in Human Welfare",
+			"Biotechnology: Principles and Processes",
+			"Biotechnology and its Applications",
+			"Ecosystem",
+			"Biodiversity and Conservation",
 		]
 	}
 };
