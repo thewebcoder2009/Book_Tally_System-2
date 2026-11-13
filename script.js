@@ -75,10 +75,10 @@ const initial = {
 			"Molecular Basis of Inheritance",
 			"Evolution",
 			"Human Health and Disease",
-			"Organisms and Population",
 			"Microbes in Human Welfare",
 			"Biotechnology: Principles and Processes",
 			"Biotechnology and its Applications",
+			"Organisms and Population",
 			"Ecosystem",
 			"Biodiversity and Conservation",
 		]
